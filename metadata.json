@@ -1,0 +1,6 @@
+
+{
+  "name": "SoleModern - E-commerce de Chaussures Premium",
+  "description": "Une plateforme e-commerce moderne et minimaliste pour chaussures, dotée d'un assistant style IA propulsé par Gemini, d'un tableau de bord admin complet et d'une gestion de panier dynamique.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
